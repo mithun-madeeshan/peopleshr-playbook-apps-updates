@@ -1,0 +1,14 @@
+{
+  "app": "implementation",
+  "version": "1.2.8",
+  "kind": "app",
+  "released": "2026-12-10",
+  "minVersion": "1.2.8",
+  "payload": "implementation/payloads/1.2.8.bin",
+  "sha256": "ad31629f61500b3e3a4b6da4ba28816597173d68312592f2c1215b8a4cf53532",
+  "size": 1872726,
+  "notes": [
+    "The app now updates itself: a card like this appears when a new version is ready",
+    "Team library: playbooks your colleagues publish appear by themselves; owners see a Waiting for your approval box"
+  ]
+}

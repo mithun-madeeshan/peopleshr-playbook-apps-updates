@@ -1,0 +1,14 @@
+{
+  "app": "creator",
+  "version": "1.1.1",
+  "kind": "app",
+  "released": "2026-12-10",
+  "minVersion": "1.1.1",
+  "payload": "creator/payloads/1.1.1.bin",
+  "sha256": "73df60a17ebcec74db8cbeb95ea1dce0c002ebc9671b8595289e881b33ae3287",
+  "size": 97457,
+  "notes": [
+    "The app now updates itself: a card like this appears when a new version is ready",
+    "Publish to the team library: pick the owner from the list of people who use the apps"
+  ]
+}
